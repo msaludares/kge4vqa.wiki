@@ -1,0 +1,1 @@
+Let’s say you are given a picture along with one question. Can you answer it?
